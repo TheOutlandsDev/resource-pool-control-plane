@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "fixture_id": "fictional-lease-and-drain-v1",
+  "synthetic_fixture": true,
+  "first_lease_state": "accepted",
+  "before_drain": {
+    "lifecycle": "ready",
+    "health_status": 200,
+    "health_body": {"status": "ok"},
+    "readiness_status": 200,
+    "readiness_body": {"ready": true, "reasons": []},
+    "ready_for_new_work_metric": 1
+  },
+  "during_drain": {
+    "lifecycle": "draining",
+    "health_status": 200,
+    "health_body": {"status": "ok"},
+    "readiness_status": 503,
+    "readiness_body": {"ready": false, "reasons": ["node_draining"]},
+    "ready_for_new_work_metric": 0
+  },
+  "first_lease_preserved_during_drain": true,
+  "same_command_returns_same_lease": true,
+  "reserved_during_drain": {
+    "cpu_threads": 4,
+    "memory_bytes": 8589934592,
+    "gpu_ids": ["synthetic-gpu-a"]
+  },
+  "new_lease_rejection": "node_draining",
+  "new_lease_absent_after_rejection": true,
+  "after_resume": {
+    "lifecycle": "ready",
+    "health_status": 200,
+    "health_body": {"status": "ok"},
+    "readiness_status": 200,
+    "readiness_body": {"ready": true, "reasons": []},
+    "ready_for_new_work_metric": 1
+  },
+  "second_lease_state_after_resume": "accepted",
+  "first_lease_preserved_after_resume": true
+}

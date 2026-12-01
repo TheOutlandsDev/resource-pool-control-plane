@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "fixture_id": "fictional-lease-and-drain-v1",
+  "synthetic_fixture": true,
+  "node_id": "synthetic-node-a",
+  "inventory": {
+    "captured_at": "2026-01-01T00:00:00Z",
+    "boot_id": "synthetic-boot-a",
+    "hostname": "synthetic-worker-a",
+    "cpu_threads": 16,
+    "memory_bytes": 68719476736,
+    "memory_available_bytes": 51539607552,
+    "load_1m": 2.0,
+    "gpus": [
+      {"device_id": "synthetic-gpu-a", "name": "Fictional GPU A", "memory_bytes": 8589934592},
+      {"device_id": "synthetic-gpu-b", "name": "Fictional GPU B", "memory_bytes": 8589934592}
+    ]
+  },
+  "drain_reason": "fictional_maintenance",
+  "first_lease": {
+    "command_id": "synthetic-command-a",
+    "lease_id": "synthetic-lease-a",
+    "workload_id": "synthetic-workload-a",
+    "fence_scope": "synthetic-workload-a",
+    "fencing_token": 1,
+    "cpu_threads": 4,
+    "memory_bytes": 8589934592,
+    "gpu_ids": ["synthetic-gpu-a"],
+    "expires_at": "2026-01-01T00:00:30Z",
+    "disconnect_policy": "terminate"
+  },
+  "second_lease": {
+    "command_id": "synthetic-command-b",
+    "lease_id": "synthetic-lease-b",
+    "workload_id": "synthetic-workload-b",
+    "fence_scope": "synthetic-workload-b",
+    "fencing_token": 1,
+    "cpu_threads": 4,
+    "memory_bytes": 8589934592,
+    "gpu_ids": ["synthetic-gpu-b"],
+    "expires_at": "2026-01-01T00:00:30Z",
+    "disconnect_policy": "terminate"
+  }
+}
