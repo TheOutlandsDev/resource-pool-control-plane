@@ -1,6 +1,6 @@
 # Resource Pool Control Plane
 
-This local release candidate demonstrates how a node reserves capacity for a lease and drains for maintenance. The fixture models one fictional node with 16 CPU threads, 64 GiB of RAM, and two fictional GPUs. The original admission policy reserves host headroom before accepting work.
+This replay shows how a fictional node reserves capacity for a lease and drains for maintenance. The fixture models one fictional node with 16 CPU threads, 64 GiB of RAM, and two fictional GPUs. The original admission policy reserves host headroom before accepting work.
 
 ## Replay the seeded lease
 
